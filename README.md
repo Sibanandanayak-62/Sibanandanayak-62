@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Sibananda
+
+I'm coding my way toward Full-Stack Development and sharping my skills.
+
+## What I'm Working On ##
+Currently learning and building with **JavaScript, React, Node.js, Express, MongoDB**
+Focusing on hands-on full-stack web appliction
+
+### Tech Stack
+**Frontend:** HTML, CSS, JAVASCRIPT, REACT
+
 
 <!--
 **Sibanandanayak-62/Sibanandanayak-62** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
